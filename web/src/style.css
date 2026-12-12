@@ -49,3 +49,11 @@ textarea{resize:vertical}
 .version a{color:#174f3b}
 .round p{white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:600px){.shell{padding-inline:14px}.top{flex-wrap:wrap;gap:4px;padding-block:9px}.inbox,.list-head{align-items:flex-start;flex-wrap:wrap}.panel{padding:14px}}
+.format-help { margin-bottom: 16px; }
+.pdf-preview { display: block; border: 1px solid #dbe6df; width: 100%; height: 70vh; }
+.resume-section { min-width: 0; border: 1px solid #dbe6df; border-radius: 10px; padding: 12px 14px; margin: 0 0 16px; }
+.resume-section legend { padding: 0 6px; font-weight: 750; }
+.resume-entry { padding-bottom: 12px; margin-bottom: 12px; border-bottom: 1px solid #dbe6df; }
+.resume-wide { grid-column: 1 / -1; }
+.resume-option { display: flex; align-items: center; gap: 8px; font-weight: 500; }
+.resume-option input { margin: 0; width: auto; }
